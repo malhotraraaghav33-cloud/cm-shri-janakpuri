@@ -1,0 +1,6 @@
+{
+  "name": "Dr. B. R. Ambedkar CM SHRI School, Janakpuri",
+  "description": "Official institutional portal for Dr. B. R. Ambedkar CM SHRI School, DESU Colony, Janakpuri, New Delhi – 110058 (Classes VI–XII, Directorate of Education, GNCTD).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
